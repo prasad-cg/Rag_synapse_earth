@@ -1,0 +1,16 @@
+azure:
+  endpoint: "https://YOUR_RESOURCE_NAME.openai.azure.com/"
+  api_key: "YOUR_AZURE_API_KEY"
+  deployment: "gpt-4o-mini"
+  api_version: "2024-02-15-preview"
+
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+qdrant:
+  url: "http://localhost:6333"
+  collection: "gbif_species"
+  vector_dim: 384
+
+data:
+  tsv_path: "data/gbif_species.tsv"
+  chunk_size: 50000
